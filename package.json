@@ -65,7 +65,7 @@
     "pg": "8.23.1",
     "prettier": "3.10.3",
     "semantic-release": "26.0.2",
-    "ts-jest": "29.4.15",
+    "ts-jest": "29.4.16",
     "typeorm": "1.1.4",
     "typescript": "5.9.3",
     "typescript-eslint": "8.75.0"
